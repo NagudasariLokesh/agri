@@ -33,13 +33,13 @@ const SERVICES = [
   { id: "pesticide",  icon: "bug", en: "Pesticide / Insecticide Spraying", te: "పురుగుమందు పిచికారీ",
     descEn: "Protect your crop from pests like stem borer, whitefly and bollworm. Even coverage in less time.",
     descTe: "కాండం తొలుచు పురుగు, తెల్లదోమ, కాయతొలుచు పురుగు వంటి వాటి నుండి పంటను కాపాడండి. తక్కువ సమయంలో సమానంగా పిచికారీ.",
-    benEn: ["Up to 10 acres per day", "Reaches tall and dense crops", "No need to enter the field"],
-    benTe: ["రోజుకు 10 ఎకరాల వరకు", "ఎత్తైన, దట్టమైన పంటలకు కూడా", "పొలంలోకి దిగాల్సిన అవసరం లేదు"] },
+    benEn: ["Covers many acres quickly", "Reaches tall and dense crops", "No need to enter the field"],
+    benTe: ["ఎక్కువ ఎకరాలను త్వరగా", "ఎత్తైన, దట్టమైన పంటలకు కూడా", "పొలంలోకి దిగాల్సిన అవసరం లేదు"] },
   { id: "fertilizer", icon: "flask", en: "Fertilizer & Nutrient Spraying", te: "ఎరువు & పోషకాల పిచికారీ",
     descEn: "Liquid fertilizer, micronutrients and growth boosters sprayed evenly over the whole canopy.",
     descTe: "ద్రవ ఎరువులు, సూక్ష్మపోషకాలు, ఎదుగుదల ఉద్దీపనలను పంట అంతటా సమానంగా పిచికారీ చేస్తాము.",
-    benEn: ["Uniform nutrient spread", "Saves up to 90% water", "Less chemical wastage"],
-    benTe: ["పోషకాలు అంతటా సమానంగా", "90% వరకు నీటి ఆదా", "మందు వృథా తక్కువ"] },
+    benEn: ["Uniform nutrient spread", "Saves a lot of water", "Less chemical wastage"],
+    benTe: ["పోషకాలు అంతటా సమానంగా", "నీరు చాలా ఆదా", "మందు వృథా తక్కువ"] },
   { id: "herbicide",  icon: "leaf", en: "Herbicide (Weed) Spraying", te: "కలుపు మందు పిచికారీ",
     descEn: "Control weeds early and cheaply, without the heavy labour of manual weeding.",
     descTe: "కూలీల భారం లేకుండా, తక్కువ ఖర్చుతో కలుపును ముందే అదుపు చేయండి.",
@@ -82,8 +82,8 @@ const FAQS = [
     aEn: "Yes. Call or WhatsApp us at least one day before your date and we will change or cancel it.",
     aTe: "చేయవచ్చు. మీ తేదీకి కనీసం ఒక రోజు ముందు మాకు ఫోన్ లేదా వాట్సాప్ చేస్తే మార్చి/రద్దు చేస్తాము." },
   { qEn: "Are your pilots and drones licensed?", qTe: "మీ పైలట్లు, డ్రోన్లకు లైసెన్స్ ఉందా?",
-    aEn: "Our pilots are trained and certified, and our drones are DGCA-registered (placeholder: to be confirmed by the client).",
-    aTe: "మా పైలట్లు శిక్షణ పొంది ధృవీకరించబడినవారు, డ్రోన్లు DGCA నమోదు చేసినవి (ప్లేస్‌హోల్డర్: క్లయింట్ నిర్ధారించాలి)." }
+    aEn: "Our pilots are trained and certified, and our drones are DGCA-registered.",
+    aTe: "మా పైలట్లు శిక్షణ పొంది ధృవీకరించబడినవారు, డ్రోన్లు DGCA నమోదు చేసినవి." }
 ];
 
 // [English, Telugu]

@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Book a Drone</title>
+<meta name="description" content="Book an agriculture spraying drone with a trained pilot. Fill the short form and our team will call you to confirm.">
+<meta name="theme-color" content="#1f6f43">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Raithu Drone Rentals: Agriculture Drone Spraying">
+<meta property="og:description" content="Book an agriculture spraying drone with a trained pilot. Fill the short form and our team will call you to confirm.">
+<meta property="og:image" content="https://nagudasarilokesh.github.io/agri/img/hero.jpg">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="book">
@@ -15,7 +22,10 @@
     <form id="bk" class="card" novalidate>
       <h3 data-i18n="bk_h_you"></h3><br>
       <div class="field"><label><span data-i18n="bk_name"></span> <span class="req">*</span></label><input id="f-name" autocomplete="name"><div class="err" data-i18n="err_required"></div></div>
-      <div class="field"><label><span data-i18n="bk_mobile"></span> <span class="req">*</span></label><input id="f-phone" inputmode="numeric" maxlength="10" autocomplete="tel"><div class="err" data-i18n="err_phone"></div></div>
+      <div class="row2">
+        <div class="field"><label><span data-i18n="bk_mobile"></span> <span class="req">*</span></label><input id="f-phone" inputmode="numeric" maxlength="10" autocomplete="tel"><div class="err" data-i18n="err_phone"></div></div>
+        <div class="field"><label data-i18n="bk_alt"></label><input id="f-alt" inputmode="numeric" maxlength="10"><div class="err" data-i18n="err_alt"></div></div>
+      </div>
       <div class="field"><label data-i18n="bk_type"></label>
         <div class="seg">
           <label><input type="radio" name="type" value="individual" checked><span data-i18n="bk_individual"></span></label>
@@ -29,11 +39,16 @@
         <div class="field"><label><span data-i18n="bk_village"></span> <span class="req">*</span></label><input id="f-village"><div class="err" data-i18n="err_required"></div></div>
       </div>
 
+      <div class="field loc">
+        <button class="btn btn-line btn-sm" type="button" id="loc-btn"><i data-ico="pin"></i><span data-i18n="bk_loc_btn"></span></button>
+        <span class="hint" id="loc-msg" data-i18n="bk_loc_hint"></span>
+      </div>
+
       <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_work"></h3><br>
       <div class="field"><label data-i18n="bk_service"></label><select id="f-service"></select></div>
       <div class="row2">
         <div class="field"><label><span data-i18n="bk_crop"></span> <span class="req">*</span></label><select id="f-crop"></select><div class="err" data-i18n="err_required"></div></div>
-        <div class="field"><label><span data-i18n="bk_acres"></span> <span class="req">*</span></label><input id="f-acres" type="number" min="0.5" step="0.5" inputmode="decimal"><div class="err" data-i18n="err_acres"></div></div>
+        <div class="field"><label><span data-i18n="bk_acres"></span> <span class="req">*</span></label><div class="inline"><input id="f-acres" type="number" min="0.5" step="0.5" inputmode="decimal"><select id="f-unit" aria-label="Unit"><option value="acres" data-i18n="bk_unit_acres"></option><option value="guntas" data-i18n="bk_unit_guntas"></option></select></div><div class="err" data-i18n="err_acres"></div></div>
       </div>
 
       <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_when"></h3><br>
@@ -70,7 +85,6 @@
     <p data-i18n="ok_wa_p" style="margin-bottom:14px"></p>
     <a class="btn btn-wa" id="wa-send" target="_blank" rel="noopener"><i data-ico="whatsapp"></i><span data-i18n="ok_wa"></span></a>
     <button class="btn btn-line" id="again" type="button" data-i18n="ok_new" style="margin-left:6px"></button>
-    <p class="hint" style="margin-top:18px" data-i18n="ok_demo"></p>
   </div>
 </div></section>
 
