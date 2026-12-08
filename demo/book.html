@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Drone</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="book">
+<div id="site-header"></div>
+<div class="page-head"><div class="wrap"><h1 data-i18n="title_book"></h1><p data-i18n="bk_page_sub"></p></div></div>
+
+<section><div class="wrap">
+  <div id="form-view" class="book-grid">
+    <form id="bk" class="card" novalidate>
+      <h3 data-i18n="bk_h_you"></h3><br>
+      <div class="field"><label><span data-i18n="bk_name"></span> <span class="req">*</span></label><input id="f-name" autocomplete="name"><div class="err" data-i18n="err_required"></div></div>
+      <div class="field"><label><span data-i18n="bk_mobile"></span> <span class="req">*</span></label><input id="f-phone" inputmode="numeric" maxlength="10" autocomplete="tel"><div class="err" data-i18n="err_phone"></div></div>
+      <div class="field"><label data-i18n="bk_type"></label>
+        <div class="seg">
+          <label><input type="radio" name="type" value="individual" checked><span data-i18n="bk_individual"></span></label>
+          <label><input type="radio" name="type" value="group"><span data-i18n="bk_group"></span></label>
+        </div></div>
+
+      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_loc"></h3><br>
+      <div class="field"><label><span data-i18n="bk_district"></span> <span class="req">*</span></label><select id="f-district"></select><div class="err" data-i18n="err_required"></div></div>
+      <div class="row2">
+        <div class="field"><label><span data-i18n="bk_mandal"></span> <span class="req">*</span></label><input id="f-mandal"><div class="err" data-i18n="err_required"></div></div>
+        <div class="field"><label><span data-i18n="bk_village"></span> <span class="req">*</span></label><input id="f-village"><div class="err" data-i18n="err_required"></div></div>
+      </div>
+
+      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_work"></h3><br>
+      <div class="field"><label data-i18n="bk_service"></label><select id="f-service"></select></div>
+      <div class="row2">
+        <div class="field"><label><span data-i18n="bk_crop"></span> <span class="req">*</span></label><select id="f-crop"></select><div class="err" data-i18n="err_required"></div></div>
+        <div class="field"><label><span data-i18n="bk_acres"></span> <span class="req">*</span></label><input id="f-acres" type="number" min="0.5" step="0.5" inputmode="decimal"><div class="err" data-i18n="err_acres"></div></div>
+      </div>
+
+      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_when"></h3><br>
+      <div class="row2">
+        <div class="field"><label><span data-i18n="bk_date"></span> <span class="req">*</span></label><input id="f-date" type="date"><div class="err" data-i18n="err_date"></div></div>
+        <div class="field"><label data-i18n="bk_slot"></label>
+          <div class="seg"><label><input type="radio" name="slot" value="morning" checked><span data-i18n="bk_morning"></span></label>
+          <label><input type="radio" name="slot" value="evening"><span data-i18n="bk_evening"></span></label></div></div>
+      </div>
+      <div class="field"><label data-i18n="bk_chem"></label>
+        <div class="seg"><label><input type="radio" name="chem" value="own" checked><span data-i18n="bk_chem_own"></span></label>
+        <label><input type="radio" name="chem" value="help"><span data-i18n="bk_chem_help"></span></label></div></div>
+      <div class="field"><label data-i18n="bk_notes"></label><textarea id="f-notes" rows="2"></textarea></div>
+      <button class="btn btn-gold" type="submit" style="width:100%;justify-content:center" data-i18n="bk_submit"></button>
+    </form>
+
+    <aside>
+      <div class="calc" style="margin-bottom:18px">
+        <h3 data-i18n="est_h"></h3>
+        <div class="result" id="live"></div>
+        <p class="hint" data-i18n="est_why"></p>
+      </div>
+      <div class="card"><h3 data-i18n="est_help"></h3><br>
+        <ul class="clean"><li data-i18n="est_h1"></li><li data-i18n="est_h2"></li><li data-i18n="est_h3"></li></ul></div>
+    </aside>
+  </div>
+
+  <div id="ok-view" class="success" hidden>
+    <div class="tick">✓</div>
+    <h2 data-i18n="ok_h"></h2><p data-i18n="ok_p"></p>
+    <p style="margin-top:10px;color:var(--muted)" data-i18n="ok_id"></p>
+    <div class="bid" id="bid"></div>
+    <div class="summary" id="summary"></div>
+    <p data-i18n="ok_wa_p" style="margin-bottom:14px"></p>
+    <a class="btn btn-wa" id="wa-send" target="_blank" rel="noopener"><i data-ico="whatsapp"></i><span data-i18n="ok_wa"></span></a>
+    <button class="btn btn-line" id="again" type="button" data-i18n="ok_new" style="margin-left:6px"></button>
+    <p class="hint" style="margin-top:18px" data-i18n="ok_demo"></p>
+  </div>
+</div></section>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+<script src="js/book.js"></script>
+</body>
+</html>

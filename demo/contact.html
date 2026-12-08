@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raithu Drone Rentals</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<div class="page-head"><div class="wrap"><h1 data-i18n="title_contact"></h1><p data-i18n="ct_page_sub"></p></div></div>
+<section><div class="wrap">
+  <div class="grid g2" style="align-items:start">
+    <div class="grid">
+      <div class="card"><h3><i data-ico="phone"></i> <span data-i18n="ct_phone"></span></h3><p><a data-tel data-phone></a></p></div>
+      <div class="card"><h3><i data-ico="whatsapp"></i> <span data-i18n="ct_wa"></span></h3><p><a data-wa target="_blank" rel="noopener" data-phone></a></p></div>
+      <div class="card"><h3><i data-ico="mail"></i> <span data-i18n="ct_email"></span></h3><p data-email></p></div>
+      <div class="card"><h3><i data-ico="pin"></i> <span data-i18n="ct_addr"></span></h3><p id="addr"></p></div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3 data-i18n="cb_h"></h3><p data-i18n="cb_p"></p><br>
+        <form id="cb" novalidate>
+          <div class="field"><label data-i18n="bk_name"></label><input id="cb-name" autocomplete="name"><div class="err" data-i18n="err_required"></div></div>
+          <div class="field"><label data-i18n="bk_mobile"></label><input id="cb-phone" inputmode="numeric" maxlength="10" autocomplete="tel"><div class="err" data-i18n="err_phone"></div></div>
+          <button class="btn btn-green" type="submit" data-i18n="cb_submit"></button>
+          <p class="hint" id="cb-ok" hidden style="color:var(--green);font-weight:600;font-size:15px"></p>
+        </form></div>
+      <div class="map"><div><div class="pin" data-ico="pin"></div><h3 data-i18n="ct_map_h"></h3><p data-i18n="ct_map_p"></p><p class="hint" data-i18n="ct_map_note"></p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+<script>
+window.pageInit = () => {
+  onLang(() => $("#addr").textContent = nm(COMPANY.address));
+  $("#cb").addEventListener("submit", e => {
+    e.preventDefault();
+    const n = $("#cb-name"), p = $("#cb-phone");
+    const okN = n.value.trim().length > 1, okP = /^[6-9]\d{9}$/.test(p.value.trim());
+    n.closest(".field").classList.toggle("bad", !okN);
+    p.closest(".field").classList.toggle("bad", !okP);
+    if (okN && okP) {
+      const msg = `Call-back request\nName: ${n.value.trim()}\nMobile: ${p.value.trim()}`;
+      window.open(`https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+      const m = $("#cb-ok"); m.textContent = t("cb_ok"); m.hidden = false; e.target.reset();
+    }
+  });
+};
+</script>
+</body>
+</html>
