@@ -6,15 +6,15 @@ const COMPANY = {
   phone: "+91 81797 75966",
   whatsapp: "918179775966",          // digits only, with country code
   email: "hello@raithudrones.example",
-  city: { en: "Vijayawada, Andhra Pradesh", te: "విజయవాడ, ఆంధ్రప్రదేశ్" },
-  address: { en: "Plot 12, Agri Hub Road, Vijayawada - 520001 (test address)", te: "ప్లాట్ 12, అగ్రి హబ్ రోడ్, విజయవాడ - 520001 (పరీక్ష చిరునామా)" }
+  city: { en: "Visakhapatnam, Andhra Pradesh", te: "విశాఖపట్నం, ఆంధ్రప్రదేశ్" },
+  address: { en: "Plot 12, Agri Hub Road, Visakhapatnam - 530001", te: "ప్లాట్ 12, అగ్రి హబ్ రోడ్, విశాఖపట్నం - 530001" }
 };
 
 const PRICING = {
   discountMinAcres: 10,
   discountPercent: 10,
   // crop id → ₹ per acre (test prices)
-  rates: { paddy: 500, cotton: 550, chilli: 600, maize: 500, groundnut: 500, redgram: 550, sugarcane: 600, turmeric: 600, mango: 700 }
+  rates: { paddy: 500, cotton: 550, chilli: 400, maize: 550, groundnut: 500, redgram: 550, sugarcane: 500, turmeric: 400, mango: 700 }
 };
 
 const CROPS = [
