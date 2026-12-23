@@ -20,7 +20,7 @@ window.pageInit = () => {
       `<optgroup label="${t("ts_label")}">${DISTRICTS.ts.map(x => opt(x[0], lang === "te" ? x[1] : x[0])).join("")}</optgroup>`;
     f("f-crop").innerHTML = opt("", t("bk_crop_ph")) + CROPS.map(c => opt(c.id, nm(c))).join("");
     f("f-service").innerHTML = SERVICES.map(s => opt(s.id, nm(s))).join("");
-    f("f-district").value = keepD; f("f-crop").value = keepC;
+    f("f-district").value = keepD; f("f-crop").value = keepC || new URLSearchParams(location.search).get("crop") || "";
     f("f-service").value = keepS || new URLSearchParams(location.search).get("service") || "pesticide";
     live(); locMsg();
   };

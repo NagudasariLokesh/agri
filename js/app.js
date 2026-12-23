@@ -12,6 +12,7 @@ const inr = n => "₹" + Math.round(n).toLocaleString("en-IN");
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = document.body.dataset.page;
+document.documentElement.classList.add("js");
 
 const PAGES = [
   ["home", "index.html"], ["services", "services.html"], ["pricing", "pricing.html"],
@@ -22,7 +23,7 @@ function buildChrome() {
   const links = PAGES.map(([id, href]) =>
     `<a href="${href}" class="${id === page ? "active" : ""} ${id === "book" ? "book" : ""}" data-i18n="nav_${id}"></a>`).join("");
   $("#site-header").outerHTML = `
-    <div class="demo-bar" data-i18n="demo_bar"></div>
+    <div class="demo-bar" id="demo-bar"><span data-i18n="demo_bar"></span><button type="button" id="demo-x" aria-label="Close">×</button></div>
     <header class="site-header"><div class="wrap">
       <a class="logo" href="index.html"><span class="mark" data-ico="drone"></span><span data-co="name"></span></a>
       <button class="burger" aria-label="Menu" id="burger">☰</button>
@@ -44,7 +45,7 @@ function buildChrome() {
           <span class="flink"><i data-ico="pin"></i><span data-co="city"></span></span>
         </div>
       </div>
-      <div class="copy"><span data-i18n="ft_copy"></span><br><span data-i18n="ft_photo"></span></div>
+      <div class="copy"><span data-i18n="ft_copy"></span><br><span data-i18n="ft_photo"></span> <span id="credits"></span></div>
     </div></footer>
     <a class="wa-float" href="https://wa.me/${COMPANY.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp" data-ico="whatsapp"></a>
     <div class="mbar">
@@ -53,6 +54,10 @@ function buildChrome() {
       <a class="m-wa" href="https://wa.me/${COMPANY.whatsapp}" target="_blank" rel="noopener"><i data-ico="whatsapp"></i><span data-i18n="btn_wa_short"></span></a>
     </div>`;
   hydrateIcons();
+  $("#credits").innerHTML = PHOTOS.map(p =>
+    `<a href="https://commons.wikimedia.org/wiki/File:${p.file}" target="_blank" rel="noopener">${p.by}</a> (${p.licUrl ? `<a href="${p.licUrl}" target="_blank" rel="noopener">${p.lic}</a>` : p.lic})`).join(", ") + ".";
+  if (store.get("rdr_bar") === "0") $("#demo-bar").hidden = true;
+  $("#demo-x").onclick = () => { $("#demo-bar").hidden = true; store.set("rdr_bar", "0"); };
   $("#burger").onclick = () => $("#menu").classList.toggle("open");
   $$("[data-lang]").forEach(b => b.onclick = () => setLang(b.dataset.lang));
 }
@@ -131,7 +136,9 @@ document.addEventListener("DOMContentLoaded", () => {
   renderList("#reviews-grid", TESTIMONIALS, r => `
     <div class="quote"><div class="stars">${"★".repeat(r.stars)}${"☆".repeat(5 - r.stars)}</div>
     <p>“${nm(r)}”</p><div class="who"><b>${r.name}</b> · ${lang === "te" ? r.placeTe : r.placeEn}</div></div>`);
-  renderList("#rate-rows", CROPS, c => `<tr><td>${nm(c)}</td><td class="price">${inr(PRICING.rates[c.id])} <small style="font-weight:400;color:var(--muted)">/ ${lang === "te" ? "ఎకరా" : "acre"}</small></td></tr>`);
+  renderList("#rate-cards", CROPS, c => `
+    <a class="rate" href="book.html?crop=${c.id}"><span class="ci">${ico("crop_" + c.id)}</span><b>${nm(c)}</b>
+    <span class="p">${inr(PRICING.rates[c.id])}</span><small>${t("per_acre")}</small></a>`);
   const faqTpl = f => `<details><summary>${lang === "te" ? f.qTe : f.qEn}</summary><p>${lang === "te" ? f.aTe : f.aEn}</p></details>`;
   renderList("#faq-list", FAQS, faqTpl);
   renderList("#faq-preview", FAQS.slice(0, 3), faqTpl);
@@ -143,4 +150,34 @@ document.addEventListener("DOMContentLoaded", () => {
   $$("[data-email]").forEach(e => e.textContent = COMPANY.email);
   if (window.pageInit) window.pageInit();
   applyI18n();
+  initMotion();
 });
+
+/* ---------- gentle motion: reveal on scroll + counting stats ---------- */
+function initMotion() {
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (calm || !("IntersectionObserver" in window)) return;
+  const sel = ".card,.step,.quote,.stats,.tiles figure,.rate,.specs div,table,.split>*,details,.banner,.map,.cta-band,section h2,section .sub,.eyebrow,.crop-row,.tabs";
+  const els = $$(sel).filter(e => !e.closest(".hero,.page-head,.success,header,footer,.mbar"));
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return;
+    en.target.classList.add("in"); io.unobserve(en.target);
+    if (en.target.classList.contains("stats")) countUp(en.target);
+  }), { threshold: .12, rootMargin: "0px 0px -6% 0px" });
+  els.forEach(e => {
+    const sibs = [...e.parentElement.children].filter(c => c.matches(sel));
+    e.style.transitionDelay = Math.min(sibs.indexOf(e), 5) * 80 + "ms";
+    e.classList.add("reveal"); io.observe(e);
+  });
+}
+function countUp(box) {
+  $$("b", box).forEach(b => {
+    const m = b.textContent.match(/^(\d+)(.*)$/); if (!m) return;
+    const end = +m[1], suf = m[2], t0 = performance.now();
+    const step = now => {
+      const k = Math.min((now - t0) / 1100, 1), v = Math.round(end * (1 - Math.pow(1 - k, 3)));
+      b.textContent = v + suf; if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
+}

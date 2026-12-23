@@ -107,3 +107,16 @@ const DISTRICTS = {
     ["Suryapet","సూర్యాపేట"],["Vikarabad","వికారాబాద్"],["Wanaparthy","వనపర్తి"],["Warangal","వరంగల్"],["Yadadri Bhuvanagiri","యాదాద్రి భువనగిరి"]
   ]
 };
+
+// Photo credits (shown in the footer). Remove an entry when its photo is replaced.
+const CC4 = "https://creativecommons.org/licenses/by-sa/4.0/";
+const PHOTOS = [
+  { by: "Christopher Hedreyd / IRRI", lic: "Public domain", file: "IRRI_BBM_rice_drone_demo_3.jpg" },
+  { by: "Shreesha Sharma", lic: "CC BY-SA 4.0", licUrl: CC4, file: "Agriculture_drone_new_technology.jpg" },
+  { by: "Ramakrishna Reddy Y", lic: "CC BY-SA 2.0", licUrl: "https://creativecommons.org/licenses/by-sa/2.0/", file: "Farms_Agriculture_Paddy_fields_Nellore_Andhra_Pradesh_India.jpg" },
+  { by: "IndianLocal", lic: "CC BY-SA 4.0", licUrl: CC4, file: "Paddy_agricultural_field.jpg" },
+  { by: "Ingo Mehling", lic: "CC BY-SA 4.0", licUrl: CC4, file: "Anegundi_-_Rice_Farmers_-_1.jpg" },
+  { by: "Timothy A. Gonsalves", lic: "CC BY-SA 4.0", licUrl: CC4, file: "Sugarcane_Field_Srirangapatna_Karnataka_Jul22_R16_06192.jpg" },
+  { by: "Nanditha Gogate, WELL Labs", lic: "CC BY-SA 4.0", licUrl: CC4, file: "Woman_picking_cotton_in_Raichur,_Karnataka.jpg" },
+  { by: "eclicks_by_bunny", lic: "CC BY-SA 4.0", licUrl: CC4, file: "Visakhapatnam_from_Simhachalam_hill.jpg" }
+];
