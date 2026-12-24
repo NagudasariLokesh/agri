@@ -3,12 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Book a Drone</title>
+<title>Book a Drone | Raithu Drone Rentals</title>
 <meta name="description" content="Book an agriculture spraying drone with a trained pilot. Fill the short form and our team will call you to confirm.">
 <meta name="theme-color" content="#1f6f43">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="canonical" href="https://nagudasarilokesh.github.io/agri/book.html">
+<link rel="alternate" hreflang="en" href="https://nagudasarilokesh.github.io/agri/book.html">
+<link rel="alternate" hreflang="te" href="https://nagudasarilokesh.github.io/agri/book.html?lang=te">
+<link rel="alternate" hreflang="x-default" href="https://nagudasarilokesh.github.io/agri/book.html">
+<meta property="og:url" content="https://nagudasarilokesh.github.io/agri/book.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Raithu Drone Rentals: Agriculture Drone Spraying">
+<meta property="og:title" content="Book a Drone | Raithu Drone Rentals">
 <meta property="og:description" content="Book an agriculture spraying drone with a trained pilot. Fill the short form and our team will call you to confirm.">
 <meta property="og:image" content="https://nagudasarilokesh.github.io/agri/img/hero.jpg">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -16,76 +21,76 @@
 </head>
 <body data-page="book">
 <div id="site-header"></div>
-<div class="page-head banner-book"><div class="wrap"><h1 data-i18n="title_book"></h1><p data-i18n="bk_page_sub"></p></div></div>
+<div class="page-head banner-book"><div class="wrap"><h1 data-i18n="title_book">Book a Drone</h1><p data-i18n="bk_page_sub">Fill the form. Our team will call you to confirm.</p></div></div>
 
 <section><div class="wrap">
   <div id="form-view" class="book-grid">
     <form id="bk" class="card" novalidate>
-      <h3 data-i18n="bk_h_you"></h3><br>
-      <div class="field"><label><span data-i18n="bk_name"></span> <span class="req">*</span></label><input id="f-name" autocomplete="name"><div class="err" data-i18n="err_required"></div></div>
+      <h3 data-i18n="bk_h_you">About you</h3><br>
+      <div class="field"><label for="f-name"><span data-i18n="bk_name">Your name</span> <span class="req">*</span></label><input id="f-name" autocomplete="name"><div class="err" data-i18n="err_required">This field is required</div></div>
       <div class="row2">
-        <div class="field"><label><span data-i18n="bk_mobile"></span> <span class="req">*</span></label><input id="f-phone" inputmode="numeric" maxlength="10" autocomplete="tel"><div class="err" data-i18n="err_phone"></div></div>
-        <div class="field"><label data-i18n="bk_alt"></label><input id="f-alt" inputmode="numeric" maxlength="10"><div class="err" data-i18n="err_alt"></div></div>
+        <div class="field"><label for="f-phone"><span data-i18n="bk_mobile">Mobile number (10 digits)</span> <span class="req">*</span></label><input id="f-phone" type="tel" inputmode="tel" maxlength="18" autocomplete="tel"><div class="err" data-i18n="err_phone">Enter a valid 10-digit mobile number</div></div>
+        <div class="field"><label for="f-alt" data-i18n="bk_alt">Alternate mobile (optional)</label><input id="f-alt" type="tel" inputmode="tel" maxlength="18"><div class="err" data-i18n="err_alt">Enter a valid 10-digit number or leave empty</div></div>
       </div>
-      <div class="field"><label data-i18n="bk_type"></label>
-        <div class="seg">
-          <label><input type="radio" name="type" value="individual" checked><span data-i18n="bk_individual"></span></label>
-          <label><input type="radio" name="type" value="group"><span data-i18n="bk_group"></span></label>
+      <div class="field"><span class="label" id="l-bk_type" data-i18n="bk_type">Booking type</span>
+        <div class="seg" role="group" aria-labelledby="l-bk_type">
+          <label><input type="radio" name="type" value="individual" checked><span data-i18n="bk_individual">Individual farmer</span></label>
+          <label><input type="radio" name="type" value="group"><span data-i18n="bk_group">Farmer group</span></label>
         </div></div>
 
-      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_loc"></h3><br>
-      <div class="field"><label><span data-i18n="bk_district"></span> <span class="req">*</span></label><select id="f-district"></select><div class="err" data-i18n="err_required"></div></div>
+      <hr class="sep"><h3 data-i18n="bk_h_loc">Field location</h3><br>
+      <div class="field"><label for="f-district"><span data-i18n="bk_district">District</span> <span class="req">*</span></label><select id="f-district"></select><div class="err" data-i18n="err_required">This field is required</div></div>
       <div class="row2">
-        <div class="field"><label><span data-i18n="bk_mandal"></span> <span class="req">*</span></label><input id="f-mandal"><div class="err" data-i18n="err_required"></div></div>
-        <div class="field"><label><span data-i18n="bk_village"></span> <span class="req">*</span></label><input id="f-village"><div class="err" data-i18n="err_required"></div></div>
+        <div class="field"><label for="f-mandal"><span data-i18n="bk_mandal">Mandal</span> <span class="req">*</span></label><input id="f-mandal"><div class="err" data-i18n="err_required">This field is required</div></div>
+        <div class="field"><label for="f-village"><span data-i18n="bk_village">Village</span> <span class="req">*</span></label><input id="f-village"><div class="err" data-i18n="err_required">This field is required</div></div>
       </div>
 
       <div class="field loc">
-        <button class="btn btn-line btn-sm" type="button" id="loc-btn"><i data-ico="pin"></i><span data-i18n="bk_loc_btn"></span></button>
-        <span class="hint" id="loc-msg" data-i18n="bk_loc_hint"></span>
+        <button class="btn btn-line btn-sm" type="button" id="loc-btn"><i data-ico="pin"></i><span data-i18n="bk_loc_btn">Share my field location</span></button>
+        <span class="hint" id="loc-msg" data-i18n="bk_loc_hint">Optional. Helps the pilot find your field.</span>
       </div>
 
-      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_work"></h3><br>
-      <div class="field"><label data-i18n="bk_service"></label><select id="f-service"></select></div>
+      <hr class="sep"><h3 data-i18n="bk_h_work">Spraying details</h3><br>
+      <div class="field"><label for="f-service" data-i18n="bk_service">Spray type</label><select id="f-service"></select></div>
       <div class="row2">
-        <div class="field"><label><span data-i18n="bk_crop"></span> <span class="req">*</span></label><select id="f-crop"></select><div class="err" data-i18n="err_required"></div></div>
-        <div class="field"><label><span data-i18n="bk_acres"></span> <span class="req">*</span></label><div class="inline"><input id="f-acres" type="number" min="0.5" step="0.5" inputmode="decimal"><select id="f-unit" aria-label="Unit"><option value="acres" data-i18n="bk_unit_acres"></option><option value="guntas" data-i18n="bk_unit_guntas"></option></select></div><div class="err" data-i18n="err_acres"></div></div>
+        <div class="field"><label for="f-crop"><span data-i18n="bk_crop">Crop</span> <span class="req">*</span></label><select id="f-crop"></select><div class="err" data-i18n="err_required">This field is required</div></div>
+        <div class="field"><label for="f-acres"><span data-i18n="bk_acres">Area to spray</span> <span class="req">*</span></label><div class="inline"><input id="f-acres" type="number" min="0.5" step="0.5" inputmode="decimal"><select id="f-unit" aria-label="Unit"><option value="acres" data-i18n="bk_unit_acres">Acres</option><option value="guntas" data-i18n="bk_unit_guntas">Guntas</option></select></div><div class="err" data-i18n="err_acres">Enter the area (at least 0.5 acre / 20 guntas)</div></div>
       </div>
 
-      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0"><h3 data-i18n="bk_h_when"></h3><br>
+      <hr class="sep"><h3 data-i18n="bk_h_when">When</h3><br>
       <div class="row2">
-        <div class="field"><label><span data-i18n="bk_date"></span> <span class="req">*</span></label><input id="f-date" type="date"><div class="err" data-i18n="err_date"></div></div>
-        <div class="field"><label data-i18n="bk_slot"></label>
-          <div class="seg"><label><input type="radio" name="slot" value="morning" checked><span data-i18n="bk_morning"></span></label>
-          <label><input type="radio" name="slot" value="evening"><span data-i18n="bk_evening"></span></label></div></div>
+        <div class="field"><label for="f-date"><span data-i18n="bk_date">Preferred date</span> <span class="req">*</span></label><input id="f-date" type="date"><div class="err" data-i18n="err_date">Choose a date from tomorrow onwards</div></div>
+        <div class="field"><span class="label" id="l-bk_slot" data-i18n="bk_slot">Time slot</span>
+          <div class="seg" role="group" aria-labelledby="l-bk_slot"><label><input type="radio" name="slot" value="morning" checked><span data-i18n="bk_morning">Morning (6–10 AM)</span></label>
+          <label><input type="radio" name="slot" value="evening"><span data-i18n="bk_evening">Evening (4–6:30 PM)</span></label></div></div>
       </div>
-      <div class="field"><label data-i18n="bk_chem"></label>
-        <div class="seg"><label><input type="radio" name="chem" value="own" checked><span data-i18n="bk_chem_own"></span></label>
-        <label><input type="radio" name="chem" value="help"><span data-i18n="bk_chem_help"></span></label></div></div>
-      <div class="field"><label data-i18n="bk_notes"></label><textarea id="f-notes" rows="2"></textarea></div>
-      <button class="btn btn-gold" type="submit" style="width:100%;justify-content:center" data-i18n="bk_submit"></button>
+      <div class="field"><span class="label" id="l-bk_chem" data-i18n="bk_chem">Chemicals</span>
+        <div class="seg" role="group" aria-labelledby="l-bk_chem"><label><input type="radio" name="chem" value="own" checked><span data-i18n="bk_chem_own">I have my own chemicals</span></label>
+        <label><input type="radio" name="chem" value="help"><span data-i18n="bk_chem_help">I need help arranging</span></label></div></div>
+      <div class="field"><label for="f-notes" data-i18n="bk_notes">Anything else? (optional)</label><textarea id="f-notes" rows="2"></textarea></div>
+      <button class="btn btn-gold" type="submit" style="width:100%;justify-content:center" data-i18n="bk_submit">Submit booking</button>
     </form>
 
     <aside>
       <div class="calc" style="margin-bottom:18px">
-        <h3 data-i18n="est_h"></h3>
+        <h3 data-i18n="est_h">Live estimate</h3>
         <div class="result" id="live"></div>
-        <p class="hint" data-i18n="est_why"></p>
+        <p class="hint" data-i18n="est_why">Drone, pilot and travel included. Chemicals extra.</p>
       </div>
-      <div class="card"><h3 data-i18n="est_help"></h3><br>
-        <ul class="clean"><li data-i18n="est_h1"></li><li data-i18n="est_h2"></li><li data-i18n="est_h3"></li></ul></div>
+      <div class="card"><h3 data-i18n="est_help">What happens next?</h3><br>
+        <ul class="clean"><li data-i18n="est_h1">Our team calls you to confirm</li><li data-i18n="est_h2">Pilot reaches your field on your date</li><li data-i18n="est_h3">Pay as agreed with the team</li></ul></div>
     </aside>
   </div>
 
   <div id="ok-view" class="success" hidden>
-    <div class="tick">✓</div>
-    <h2 data-i18n="ok_h"></h2><p data-i18n="ok_p"></p>
-    <p style="margin-top:10px;color:var(--muted)" data-i18n="ok_id"></p>
+    <div class="tick" data-ico="whatsapp"></div>
+    <h2 data-i18n="ok_h">One more step: send your booking</h2><p data-i18n="ok_p">Your booking has not reached us yet.</p>
+    <p style="margin-top:10px;color:var(--muted)" data-i18n="ok_id">Your booking ID</p>
     <div class="bid" id="bid"></div>
     <div class="summary" id="summary"></div>
-    <p data-i18n="ok_wa_p" style="margin-bottom:14px"></p>
-    <a class="btn btn-wa" id="wa-send" target="_blank" rel="noopener"><i data-ico="whatsapp"></i><span data-i18n="ok_wa"></span></a>
-    <button class="btn btn-line" id="again" type="button" data-i18n="ok_new" style="margin-left:6px"></button>
+    <p data-i18n="ok_wa_p" style="margin-bottom:14px">Tap the button below, then press Send in WhatsApp. Our team will call you to confirm.</p>
+    <a class="btn btn-wa" id="wa-send" target="_blank" rel="noopener"><i data-ico="whatsapp"></i><span data-i18n="ok_wa">Send on WhatsApp</span></a>
+    <button class="btn btn-line" id="again" type="button" data-i18n="ok_new" style="margin-left:6px">Make another booking</button>
   </div>
 </div></section>
 

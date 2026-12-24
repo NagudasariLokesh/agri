@@ -3,6 +3,7 @@ window.pageInit = () => {
   const f = id => $("#" + id);
   const radio = n => $(`input[name="${n}"]:checked`).value;
   let lastBooking = null, coords = null;
+  const params = new URLSearchParams(location.search);
 
   // min date = tomorrow
   const d = new Date(); d.setDate(d.getDate() + 1);
@@ -16,17 +17,18 @@ window.pageInit = () => {
     const keepD = f("f-district").value, keepC = f("f-crop").value, keepS = f("f-service").value;
     const opt = (v, l) => `<option value="${v}">${l}</option>`;
     f("f-district").innerHTML = opt("", t("bk_district_ph")) +
-      `<optgroup label="${t("ap_label")}">${DISTRICTS.ap.map(x => opt(x[0], lang === "te" ? x[1] : x[0])).join("")}</optgroup>` +
-      `<optgroup label="${t("ts_label")}">${DISTRICTS.ts.map(x => opt(x[0], lang === "te" ? x[1] : x[0])).join("")}</optgroup>`;
+      `<optgroup label="${t("ap_label")}">${DISTRICTS.ap.map(x => opt(x[0], distName(x))).join("")}</optgroup>` +
+      `<optgroup label="${t("ts_label")}">${DISTRICTS.ts.map(x => opt(x[0], distName(x))).join("")}</optgroup>`;
     f("f-crop").innerHTML = opt("", t("bk_crop_ph")) + CROPS.map(c => opt(c.id, nm(c))).join("");
     f("f-service").innerHTML = SERVICES.map(s => opt(s.id, nm(s))).join("");
-    f("f-district").value = keepD; f("f-crop").value = keepC || new URLSearchParams(location.search).get("crop") || "";
-    f("f-service").value = keepS || new URLSearchParams(location.search).get("service") || "pesticide";
+    f("f-district").value = keepD; f("f-crop").value = keepC || params.get("crop") || "";
+    f("f-service").value = keepS || params.get("service") || "pesticide";
     live(); locMsg();
   };
 
   const live = () => { f("live").innerHTML = estimateHTML(estimate(f("f-crop").value, acresVal())); };
   ["f-crop", "f-acres", "f-unit"].forEach(id => { f(id).addEventListener("input", live); f(id).addEventListener("change", live); });
+  f("f-acres").value = params.get("acres") || "";
   onLang(fillSelects);
 
   // share location (optional)
@@ -48,7 +50,8 @@ window.pageInit = () => {
 
   f("bk").addEventListener("submit", e => {
     e.preventDefault();
-    const alt = f("f-alt").value.trim();
+    ["f-phone", "f-alt"].forEach(id => f(id).value = cleanPhone(f(id).value));
+    const alt = f("f-alt").value;
     const checks = [
       mark(f("f-name"), f("f-name").value.trim().length > 1),
       mark(f("f-phone"), /^[6-9]\d{9}$/.test(f("f-phone").value.trim())),
@@ -77,7 +80,7 @@ window.pageInit = () => {
     const b = lastBooking; if (!b) return;
     f("form-view").hidden = true; f("ok-view").hidden = false;
     f("bid").textContent = b.id;
-    const loc = `${b.village}, ${b.mandal}, ${lang === "te" ? nameOf(DISTRICTS.ap.concat(DISTRICTS.ts), b.dist)[1] : b.dist}`;
+    const loc = `${b.village}, ${b.mandal}, ${distName(nameOf(DISTRICTS.ap.concat(DISTRICTS.ts), b.dist))}`;
     const acres = +b.est.acres.toFixed(2);
     const rows = [
       ["s_name", b.name], ["s_mobile", "+91 " + b.phone]];
@@ -99,7 +102,7 @@ window.pageInit = () => {
       `Date: ${b.date} (${b.slot})`, `Chemicals: ${b.chem === "own" ? "farmer has own" : "need help arranging"}`,
       `Estimate: ${inr(b.est.total)}`, b.notes ? `Notes: ${b.notes}` : ""
     ].filter(Boolean).join("\n");
-    f("wa-send").href = `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(msg)}`;
+    f("wa-send").href = `${WA}?text=${encodeURIComponent(msg)}`;
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
   onLang(() => { if (!f("ok-view").hidden) showSuccess(); });

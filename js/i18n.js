@@ -1,7 +1,6 @@
 /* UI text in English and Telugu */
 const I18N = {
 en: {
-  demo_bar: "Demo website: company name, prices, phone numbers and reviews are test data",
   nav_home: "Home", nav_services: "Services", nav_pricing: "Pricing", nav_book: "Book a Drone", nav_about: "About Us", nav_faq: "FAQ", nav_contact: "Contact",
   title_home: "Book a Spraying Drone for Your Field",
   title_services: "Our Drone Services", title_pricing: "Pricing & Cost Calculator", title_book: "Book a Drone",
@@ -10,11 +9,10 @@ en: {
   hero_tag: "DRONE SPRAYING FOR FARMERS",
   hero_h1: "Book a spraying drone for your field",
   hero_lead: "We send a drone and a trained pilot to your farm. Spray your whole field in minutes, not days.",
-  btn_book: "Book a Drone →", btn_calc: "Check the cost", btn_whatsapp: "WhatsApp us", btn_call: "Call us",
-  chip1: "✓ Drone + pilot included", chip2: "✓ Saves water & labour", chip3: "✓ AP & Telangana",
+  btn_book: "Book a Drone →", btn_whatsapp: "WhatsApp us", btn_call: "Call us",
 
-  home_services_h: "Our services", home_services_sub: "Done by drone, right at your field.",
-  book_this: "Book this service →", benefits: "Benefits",
+  home_services_sub: "Done by drone, right at your field.",
+  book_this: "Book this service →",
   how_h: "How it works", how_sub: "Four simple steps, from booking to a sprayed field.",
   how1_h: "Book", how1_p: "Fill the short form on your phone. Takes 2 minutes.",
   how2_h: "Confirm", how2_p: "Our team calls you to confirm date, time and chemicals.",
@@ -27,18 +25,16 @@ en: {
   why4_h: "Safer for you", why4_p: "You stay away from harmful chemicals while spraying.",
   crops_h: "Crops we spray", crops_sub: "Tell us your crop. We set the drone for it.",
   calc_h: "Quick cost calculator", calc_sub: "Choose your crop and acres to get an estimate.",
-  reviews_h: "What farmers say", reviews_sub: "Farmers who used our drone service.",
+
   faq_prev_h: "Common questions", faq_all: "See all questions →",
   band_h: "Ready to spray your field?", band_p: "Book now and our team will call you to confirm.",
 
   svc_page_sub: "Drone spraying for every stage of your crop.",
-  svc_crops: "Works for", svc_crops_all: "Paddy, cotton, chilli, maize, groundnut, red gram, sugarcane, turmeric, mango",
 
   pr_page_sub: "Simple per-acre rates. Drone, pilot and travel are included.",
-  pr_table_h: "Rates by crop", th_crop: "Crop", th_rate: "Rate per acre",
-  pr_test_note: "Final rates are confirmed by our team when they call you.",
+  pr_table_h: "Rates by crop",
   disc_h: "Group booking discount", disc_p: "Book 10 acres or more and get 10% off. Farmers of one village can book together.",
-  incl_h: "What's included", incl1: "Spraying drone", incl2: "Trained & certified pilot", incl3: "Travel to your field", incl4: "Even, controlled spraying",
+  incl_h: "What's included", incl1: "Spraying drone", incl2: "Trained pilot", incl3: "Travel to your field", incl4: "Even, controlled spraying",
   incl_not: "Chemicals are extra. Use your own, or we can arrange them.",
   calc_crop: "Crop", calc_acres: "Number of acres", calc_choose: "Select crop",
   calc_base: "Spraying charge", calc_disc: "Group discount", calc_total: "Estimated total", calc_empty: "Select a crop and enter acres to see the estimate.",
@@ -58,17 +54,16 @@ en: {
   est_h: "Live estimate", est_why: "Drone, pilot and travel included. Chemicals extra.",
   est_help: "What happens next?", est_h1: "Our team calls you to confirm", est_h2: "Pilot reaches your field on your date", est_h3: "Pay as agreed with the team",
 
-  ok_h: "Booking received!", ok_p: "Thank you. Our team will call you shortly to confirm.",
-  ok_id: "Your booking ID", ok_wa_p: "To speed things up, send these details to us on WhatsApp.",
+  ok_h: "One more step: send your booking", ok_p: "Your booking has not reached us yet.",
+  ok_id: "Your booking ID", ok_wa_p: "Tap the button below, then press Send in WhatsApp. Our team will call you to confirm.",
   ok_wa: "Send on WhatsApp", ok_new: "Make another booking",
   s_name: "Name", s_mobile: "Mobile", s_type: "Type", s_loc: "Location", s_service: "Service", s_crop: "Crop", s_acres: "Acres", s_date: "Date", s_slot: "Slot", s_chem: "Chemicals", s_est: "Estimate",
-  ok_demo: "Demo: this booking is not saved anywhere yet. In the live version it will be stored and the company will be alerted.",
 
   ab_page_sub: "Who we are and where we work.",
   ab_story_h: "Our story", ab_story_p1: "Raithu Drone Rentals started with one idea: every farmer should be able to use modern drone technology without buying an expensive machine.",
   ab_story_p2: "We bring the drone and the pilot to your field. You just tell us the crop and the date.",
-  ab_pilots_h: "Trained & certified pilots", ab_pilots_p: "Every pilot is trained in safe flying, correct spraying and chemical handling.",
-  ab_dgca_h: "DGCA-registered drones", ab_dgca_p: "Our drones follow aviation rules and safety checks.",
+  ab_pilots_h: "Trained pilots", ab_pilots_p: "Every pilot is trained in safe flying, correct spraying and chemical handling.",
+
   ab_support_h: "Local support", ab_support_p: "Telugu-speaking team available by phone and WhatsApp.",
   ab_dist_h: "Districts we serve", ab_dist_sub: "We serve farmers across both states.",
 
@@ -76,8 +71,8 @@ en: {
   faq_more: "Still have a question?",
 
   ct_page_sub: "Call, WhatsApp or ask for a call-back.",
-  ct_phone: "Phone", ct_wa: "WhatsApp", ct_email: "Email", ct_addr: "Address",
-  ct_map_h: "Service area", ct_map_p: "Andhra Pradesh & Telangana", ct_map_note: "Map will be added with real office location",
+  ct_phone: "Phone", ct_wa: "WhatsApp", ct_addr: "Address",
+  ct_map_h: "Service area", ct_map_p: "Andhra Pradesh & Telangana",
   cb_h: "Request a call-back", cb_p: "Leave your number and we will call you.",
   cb_submit: "Call me back", cb_ok: "Thank you! WhatsApp has opened with your request. Please press Send. We will call you soon.",
 
@@ -87,10 +82,10 @@ en: {
   cost_h: "Know your cost before you book", cost_p: "Pick your crop and acres. You see the price at once, with no hidden charges.",
   cost_b1: "Per-acre rates, drone + pilot included", cost_b2: "10% off for 10 acres or more", cost_b3: "Team confirms the final amount by phone",
   ft_photo: "Photos via Wikimedia Commons (cropped and compressed):",
-  spec_h: "Our spraying drones", spec_sub: "Typical specifications. The company will confirm the exact model details.",
+  spec_h: "Our spraying drones", spec_sub: "Typical figures for spraying drones.",
   spec1_n: "10–16 L", spec1_l: "Tank capacity", spec2_n: "6–8", spec2_l: "Acres per hour", spec3_n: "4–6 m", spec3_l: "Spray width", spec4_n: "2", spec4_l: "Person team: pilot + helper",
   cmp_h: "Drone vs manual spraying", cmp_sub: "Why more farmers are choosing drones.",
-  cmp_th0: "", cmp_thd: "Drone spraying", cmp_thm: "Manual spraying",
+  cmp_thd: "Drone spraying", cmp_thm: "Manual spraying",
   cmp_r1: "Time for 10 acres", cmp_d1: "A few hours", cmp_m1: "2–3 days",
   cmp_r2: "Workers needed", cmp_d2: "2-person team", cmp_m2: "6–8 workers",
   cmp_r3: "Water used", cmp_d3: "Very low", cmp_m3: "High",
@@ -102,18 +97,17 @@ en: {
   bk_loc_btn: "Share my field location", bk_loc_hint: "Optional. Helps the pilot find your field.", bk_loc_ok: "Location added", bk_loc_fail: "Could not get location. You can skip this.",
   err_alt: "Enter a valid 10-digit number or leave empty", s_alt: "Alternate mobile", s_map: "Field map",
   ey_about: "Who we are",
-  ey_services: "What we do", ey_how: "Simple process", ey_tiles: "Every field", ey_cost: "Clear pricing", ey_reviews: "Farmer voices",
+  ey_services: "What we do", ey_how: "Simple process", ey_tiles: "Every field", ey_cost: "Clear pricing",
   tiles_h: "Every crop, every field", tiles_sub: "From paddy to orchards, one drone service for all your spraying.",
   tile_paddy: "Paddy fields", tile_cane: "Sugarcane", tile_cotton: "Cotton", tile_orchard: "Orchards & plantations",
-  ab_photo_alt: "Farmers working in a paddy field",
-  ct_hours: "Working hours", ct_hours_v: "Mon–Sat · 7:00 AM – 7:00 PM", ct_map_load: "Loading map…",
+
+  ct_hours: "Working hours", ct_hours_v: "Mon–Sat · 7:00 AM – 7:00 PM",
   rates_hint: "Tap a crop to book it.",
   ft_about: "Drone spraying services for farmers in Andhra Pradesh and Telangana.",
   ft_links: "Quick links", ft_contact: "Contact", ft_copy: "© 2026 Raithu Drone Rentals. All rights reserved."
 },
 
 te: {
-  demo_bar: "డెమో వెబ్‌సైట్: కంపెనీ పేరు, ధరలు, ఫోన్ నంబర్లు, రివ్యూలు అన్నీ పరీక్ష సమాచారం మాత్రమే",
   nav_home: "హోమ్", nav_services: "సేవలు", nav_pricing: "ధరలు", nav_book: "డ్రోన్ బుక్ చేయండి", nav_about: "మా గురించి", nav_faq: "సందేహాలు", nav_contact: "సంప్రదించండి",
   title_home: "మీ పొలానికి పిచికారీ డ్రోన్ బుక్ చేయండి",
   title_services: "మా డ్రోన్ సేవలు", title_pricing: "ధరలు & ఖర్చు కాలిక్యులేటర్", title_book: "డ్రోన్ బుక్ చేయండి",
@@ -122,11 +116,10 @@ te: {
   hero_tag: "రైతుల కోసం డ్రోన్ పిచికారీ",
   hero_h1: "మీ పొలానికి పిచికారీ డ్రోన్ బుక్ చేయండి",
   hero_lead: "డ్రోన్‌తో పాటు శిక్షణ పొందిన పైలట్‌ను మీ పొలానికి పంపుతాము. రోజుల పని నిమిషాల్లో పూర్తి.",
-  btn_book: "డ్రోన్ బుక్ చేయండి →", btn_calc: "ఖర్చు చూడండి", btn_whatsapp: "వాట్సాప్ చేయండి", btn_call: "ఫోన్ చేయండి",
-  chip1: "✓ డ్రోన్ + పైలట్ కలిపి", chip2: "✓ నీరు, కూలీల ఆదా", chip3: "✓ ఏపీ & తెలంగాణ",
+  btn_book: "డ్రోన్ బుక్ చేయండి →", btn_whatsapp: "వాట్సాప్ చేయండి", btn_call: "ఫోన్ చేయండి",
 
-  home_services_h: "మా సేవలు", home_services_sub: "మీ పొలంలోనే డ్రోన్‌తో పిచికారీ.",
-  book_this: "ఈ సేవ బుక్ చేయండి →", benefits: "ప్రయోజనాలు",
+  home_services_sub: "మీ పొలంలోనే డ్రోన్‌తో పిచికారీ.",
+  book_this: "ఈ సేవ బుక్ చేయండి →",
   how_h: "ఎలా పని చేస్తుంది", how_sub: "బుకింగ్ నుండి పిచికారీ వరకు నాలుగు సులభమైన దశలు.",
   how1_h: "బుక్ చేయండి", how1_p: "ఫోన్‌లో చిన్న ఫారం నింపండి. 2 నిమిషాలు చాలు.",
   how2_h: "నిర్ధారణ", how2_p: "తేదీ, సమయం, మందుల కోసం మా బృందం మీకు ఫోన్ చేస్తుంది.",
@@ -139,18 +132,16 @@ te: {
   why4_h: "మీకు సురక్షితం", why4_p: "పిచికారీ సమయంలో హానికరమైన మందులకు మీరు దూరంగా ఉంటారు.",
   crops_h: "మేము పిచికారీ చేసే పంటలు", crops_sub: "మీ పంట చెప్పండి. దానికి తగ్గట్టు డ్రోన్‌ను సెట్ చేస్తాము.",
   calc_h: "త్వరిత ఖర్చు కాలిక్యులేటర్", calc_sub: "పంట, ఎకరాలు ఎంచుకుని అంచనా తెలుసుకోండి.",
-  reviews_h: "రైతులు ఏమంటున్నారు", reviews_sub: "మా డ్రోన్ సేవను వాడిన రైతులు.",
+
   faq_prev_h: "సాధారణ సందేహాలు", faq_all: "అన్ని ప్రశ్నలు చూడండి →",
   band_h: "మీ పొలానికి పిచికారీ చేయించాలా?", band_p: "ఇప్పుడే బుక్ చేయండి. నిర్ధారణ కోసం మా బృందం మీకు ఫోన్ చేస్తుంది.",
 
   svc_page_sub: "పంట ప్రతి దశకూ డ్రోన్ పిచికారీ.",
-  svc_crops: "ఈ పంటలకు", svc_crops_all: "వరి, పత్తి, మిర్చి, మొక్కజొన్న, వేరుశనగ, కందులు, చెరకు, పసుపు, మామిడి",
 
   pr_page_sub: "ఎకరాకు సులభమైన ధరలు. డ్రోన్, పైలట్, ప్రయాణ ఖర్చు కలిపే ఉంటాయి.",
-  pr_table_h: "పంట వారీగా ధరలు", th_crop: "పంట", th_rate: "ఎకరాకు ధర",
-  pr_test_note: "తుది ధరలను మా బృందం మీకు ఫోన్ చేసినప్పుడు నిర్ధారిస్తుంది.",
+  pr_table_h: "పంట వారీగా ధరలు",
   disc_h: "గ్రూప్ బుకింగ్ తగ్గింపు", disc_p: "10 ఎకరాలు లేదా అంతకంటే ఎక్కువ బుక్ చేస్తే 10% తగ్గింపు. ఒకే గ్రామ రైతులు కలిసి బుక్ చేయవచ్చు.",
-  incl_h: "ధరలో ఏమేం ఉన్నాయి", incl1: "పిచికారీ డ్రోన్", incl2: "శిక్షణ పొందిన, ధృవీకరించబడిన పైలట్", incl3: "మీ పొలం వరకు ప్రయాణం", incl4: "సమానమైన, నియంత్రిత పిచికారీ",
+  incl_h: "ధరలో ఏమేం ఉన్నాయి", incl1: "పిచికారీ డ్రోన్", incl2: "శిక్షణ పొందిన పైలట్", incl3: "మీ పొలం వరకు ప్రయాణం", incl4: "సమానమైన, నియంత్రిత పిచికారీ",
   incl_not: "మందుల ఖర్చు అదనం. మీరే తెచ్చుకోవచ్చు, లేదా మేము ఏర్పాటు చేస్తాము.",
   calc_crop: "పంట", calc_acres: "ఎకరాల సంఖ్య", calc_choose: "పంటను ఎంచుకోండి",
   calc_base: "పిచికారీ ఛార్జీ", calc_disc: "గ్రూప్ తగ్గింపు", calc_total: "అంచనా మొత్తం", calc_empty: "అంచనా చూడటానికి పంటను ఎంచుకుని ఎకరాలు నమోదు చేయండి.",
@@ -170,17 +161,16 @@ te: {
   est_h: "ప్రత్యక్ష అంచనా", est_why: "డ్రోన్, పైలట్, ప్రయాణం కలిపి. మందుల ఖర్చు అదనం.",
   est_help: "తర్వాత ఏమి జరుగుతుంది?", est_h1: "నిర్ధారణ కోసం మా బృందం ఫోన్ చేస్తుంది", est_h2: "మీ తేదీన పైలట్ మీ పొలానికి వస్తారు", est_h3: "బృందంతో అంగీకరించినట్లు చెల్లించండి",
 
-  ok_h: "బుకింగ్ అందింది!", ok_p: "ధన్యవాదాలు. నిర్ధారణ కోసం మా బృందం త్వరలో మీకు ఫోన్ చేస్తుంది.",
-  ok_id: "మీ బుకింగ్ ఐడి", ok_wa_p: "త్వరగా పని జరగడానికి ఈ వివరాలను వాట్సాప్‌లో మాకు పంపండి.",
+  ok_h: "ఇంకో అడుగు: మీ బుకింగ్ పంపండి", ok_p: "మీ బుకింగ్ ఇంకా మాకు చేరలేదు.",
+  ok_id: "మీ బుకింగ్ ఐడి", ok_wa_p: "కింది బటన్ నొక్కి, వాట్సాప్‌లో Send నొక్కండి. నిర్ధారణ కోసం మా బృందం మీకు ఫోన్ చేస్తుంది.",
   ok_wa: "వాట్సాప్‌లో పంపండి", ok_new: "మరో బుకింగ్ చేయండి",
   s_name: "పేరు", s_mobile: "మొబైల్", s_type: "రకం", s_loc: "ప్రాంతం", s_service: "సేవ", s_crop: "పంట", s_acres: "ఎకరాలు", s_date: "తేదీ", s_slot: "సమయం", s_chem: "మందులు", s_est: "అంచనా",
-  ok_demo: "డెమో: ఈ బుకింగ్ ఇంకా ఎక్కడా భద్రపరచబడదు. అసలు వెర్షన్‌లో భద్రపరచి, కంపెనీకి సమాచారం వెళ్తుంది.",
 
   ab_page_sub: "మేము ఎవరం, ఎక్కడ పని చేస్తాం.",
   ab_story_h: "మా కథ", ab_story_p1: "రైతు డ్రోన్ రెంటల్స్ ఒక ఆలోచనతో మొదలైంది: ఖరీదైన యంత్రం కొనకుండానే ప్రతి రైతూ ఆధునిక డ్రోన్ సాంకేతికతను వాడుకోగలగాలి.",
   ab_story_p2: "డ్రోన్‌ను, పైలట్‌ను మేమే మీ పొలానికి తీసుకువస్తాం. మీరు పంట, తేదీ చెబితే చాలు.",
-  ab_pilots_h: "శిక్షణ పొందిన, ధృవీకరించబడిన పైలట్లు", ab_pilots_p: "ప్రతి పైలట్ సురక్షిత ఎగురవేత, సరైన పిచికారీ, మందుల నిర్వహణలో శిక్షణ పొందారు.",
-  ab_dgca_h: "DGCA నమోదైన డ్రోన్లు", ab_dgca_p: "మా డ్రోన్లు విమానయాన నియమాలు, భద్రతా తనిఖీలను పాటిస్తాయి.",
+  ab_pilots_h: "శిక్షణ పొందిన పైలట్లు", ab_pilots_p: "ప్రతి పైలట్ సురక్షిత ఎగురవేత, సరైన పిచికారీ, మందుల నిర్వహణలో శిక్షణ పొందారు.",
+
   ab_support_h: "స్థానిక సహాయం", ab_support_p: "తెలుగు మాట్లాడే బృందం ఫోన్, వాట్సాప్‌లో అందుబాటులో ఉంటుంది.",
   ab_dist_h: "మేము సేవ చేసే జిల్లాలు", ab_dist_sub: "రెండు రాష్ట్రాల రైతులకు మేము సేవ చేస్తాము.",
 
@@ -188,8 +178,8 @@ te: {
   faq_more: "ఇంకా సందేహం ఉందా?",
 
   ct_page_sub: "ఫోన్ చేయండి, వాట్సాప్ చేయండి, లేదా మేమే ఫోన్ చేయమని అడగండి.",
-  ct_phone: "ఫోన్", ct_wa: "వాట్సాప్", ct_email: "ఈమెయిల్", ct_addr: "చిరునామా",
-  ct_map_h: "సేవా ప్రాంతం", ct_map_p: "ఆంధ్రప్రదేశ్ & తెలంగాణ", ct_map_note: "అసలు కార్యాలయ చిరునామాతో మ్యాప్ చేరుస్తాం",
+  ct_phone: "ఫోన్", ct_wa: "వాట్సాప్", ct_addr: "చిరునామా",
+  ct_map_h: "సేవా ప్రాంతం", ct_map_p: "ఆంధ్రప్రదేశ్ & తెలంగాణ",
   cb_h: "తిరిగి ఫోన్ చేయమని అడగండి", cb_p: "మీ నంబర్ ఇవ్వండి, మేము ఫోన్ చేస్తాము.",
   cb_submit: "నాకు ఫోన్ చేయండి", cb_ok: "ధన్యవాదాలు! వాట్సాప్ తెరుచుకుంది, దయచేసి Send నొక్కండి. మేము త్వరలో ఫోన్ చేస్తాము.",
 
@@ -199,10 +189,10 @@ te: {
   cost_h: "బుక్ చేసే ముందే ఖర్చు తెలుసుకోండి", cost_p: "పంట, ఎకరాలు ఎంచుకోండి. దాచిన ఛార్జీలు లేకుండా ధర వెంటనే కనిపిస్తుంది.",
   cost_b1: "ఎకరాకు ధర, డ్రోన్ + పైలట్ కలిపి", cost_b2: "10 ఎకరాలు లేదా ఎక్కువకు 10% తగ్గింపు", cost_b3: "తుది మొత్తాన్ని బృందం ఫోన్‌లో నిర్ధారిస్తుంది",
   ft_photo: "ఫోటోలు: వికీమీడియా కామన్స్ (కత్తిరించి, కుదించినవి):",
-  spec_h: "మా పిచికారీ డ్రోన్లు", spec_sub: "సాధారణ వివరాలు. ఖచ్చితమైన మోడల్ వివరాలను కంపెనీ నిర్ధారిస్తుంది.",
+  spec_h: "మా పిచికారీ డ్రోన్లు", spec_sub: "పిచికారీ డ్రోన్ల సాధారణ వివరాలు.",
   spec1_n: "10–16 లీ.", spec1_l: "ట్యాంక్ సామర్థ్యం", spec2_n: "6–8", spec2_l: "గంటకు ఎకరాలు", spec3_n: "4–6 మీ.", spec3_l: "పిచికారీ వెడల్పు", spec4_n: "2", spec4_l: "మంది బృందం: పైలట్ + సహాయకుడు",
   cmp_h: "డ్రోన్ vs చేతి పిచికారీ", cmp_sub: "ఎక్కువ మంది రైతులు డ్రోన్‌ను ఎందుకు ఎంచుకుంటున్నారు.",
-  cmp_th0: "", cmp_thd: "డ్రోన్ పిచికారీ", cmp_thm: "చేతి పిచికారీ",
+  cmp_thd: "డ్రోన్ పిచికారీ", cmp_thm: "చేతి పిచికారీ",
   cmp_r1: "10 ఎకరాలకు సమయం", cmp_d1: "కొన్ని గంటలు", cmp_m1: "2–3 రోజులు",
   cmp_r2: "అవసరమైన కూలీలు", cmp_d2: "2 మంది బృందం", cmp_m2: "6–8 మంది కూలీలు",
   cmp_r3: "వాడే నీరు", cmp_d3: "చాలా తక్కువ", cmp_m3: "ఎక్కువ",
@@ -214,11 +204,11 @@ te: {
   bk_loc_btn: "నా పొలం లొకేషన్ పంపండి", bk_loc_hint: "ఐచ్ఛికం. పైలట్ మీ పొలాన్ని సులభంగా కనుగొంటారు.", bk_loc_ok: "లొకేషన్ జోడించబడింది", bk_loc_fail: "లొకేషన్ తీసుకోలేకపోయాం. దీన్ని వదిలేయవచ్చు.",
   err_alt: "సరైన 10 అంకెల నంబర్ ఇవ్వండి లేదా ఖాళీగా వదలండి", s_alt: "మరో మొబైల్", s_map: "పొలం మ్యాప్",
   ey_about: "మేము ఎవరం",
-  ey_services: "మా సేవలు", ey_how: "సులభ ప్రక్రియ", ey_tiles: "ప్రతి పొలం", ey_cost: "స్పష్టమైన ధరలు", ey_reviews: "రైతుల మాట",
+  ey_services: "మా సేవలు", ey_how: "సులభ ప్రక్రియ", ey_tiles: "ప్రతి పొలం", ey_cost: "స్పష్టమైన ధరలు",
   tiles_h: "ప్రతి పంటకు, ప్రతి పొలానికి", tiles_sub: "వరి నుండి తోటల వరకు, మీ అన్ని పిచికారీలకు ఒకే డ్రోన్ సేవ.",
   tile_paddy: "వరి పొలాలు", tile_cane: "చెరకు", tile_cotton: "పత్తి", tile_orchard: "తోటలు",
-  ab_photo_alt: "వరి పొలంలో పని చేస్తున్న రైతులు",
-  ct_hours: "పని వేళలు", ct_hours_v: "సోమ–శని · ఉదయం 7:00 – సాయంత్రం 7:00", ct_map_load: "మ్యాప్ లోడ్ అవుతోంది…",
+
+  ct_hours: "పని వేళలు", ct_hours_v: "సోమ–శని · ఉదయం 7:00 – సాయంత్రం 7:00",
   rates_hint: "బుక్ చేయడానికి పంటపై నొక్కండి.",
   ft_about: "ఆంధ్రప్రదేశ్, తెలంగాణ రైతులకు డ్రోన్ పిచికారీ సేవలు.",
   ft_links: "త్వరిత లింకులు", ft_contact: "సంప్రదింపు", ft_copy: "© 2026 రైతు డ్రోన్ రెంటల్స్. అన్ని హక్కులు రిజర్వ్ చేయబడ్డాయి."
